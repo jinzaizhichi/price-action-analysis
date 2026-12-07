@@ -77,7 +77,7 @@ python3 -m venv .venv && .venv/bin/pip install Pillow
 | 平台 | 安装命令 | 备注 |
 |------|---------|------|
 | **Linux (Debian/Ubuntu)** | `sudo apt install fonts-wqy-zenhei` | 推荐，文泉驿正黑 |
-| **Linux (Arch)** | `yay -S wqy-zenhei` | |
+| **macOS** | `brew install wqy-microhei` | |
 | **macOS** | 无需额外安装 | 系统自带 PingFang / STHeiti |
 | **Windows** | 无需额外安装 | 系统自带微软雅黑 / SimHei |
 
